@@ -50,13 +50,13 @@ namespace Convert_XYWH_ValueFromPS_to_Unity
         private void Btn_Calc(object sender, EventArgs e)
         {
             //X
-            TextBox_Unity_X.Text = TextBox_PS_X.Text;
+            TextBox_Unity_X.Text = int.Parse(TextBox_PS_X.Text).ToString();
             //Y
             TextBox_Unity_Y.Text = (int.Parse(TextBox_Picture_H.Text) - int.Parse(TextBox_PS_Y.Text) - int.Parse(TextBox_PS_H.Text)).ToString();
             //W
-            TextBox_Unity_W.Text = TextBox_PS_W.Text;
+            TextBox_Unity_W.Text = int.Parse(TextBox_PS_W.Text).ToString();
             //H
-            TextBox_Unity_H.Text = TextBox_PS_H.Text;
+            TextBox_Unity_H.Text = int.Parse(TextBox_PS_H.Text).ToString();
         }
     }
 }
