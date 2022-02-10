@@ -32,7 +32,7 @@ namespace Convert_XYWH_ValueFromPS_to_Unity
 
             for (int a = 0; a < TB.Length; a++)
             {
-                TB[a].Text = "0";
+                //TB[a].Text = "0";
 
                 TB[a].KeyPress += (Sender, E) =>
                  {

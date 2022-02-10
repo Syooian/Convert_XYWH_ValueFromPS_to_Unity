@@ -96,6 +96,7 @@
             this.TextBox_PS_H.Name = "TextBox_PS_H";
             this.TextBox_PS_H.Size = new System.Drawing.Size(38, 22);
             this.TextBox_PS_H.TabIndex = 3;
+            this.TextBox_PS_H.Text = "0";
             this.TextBox_PS_H.WordWrap = false;
             // 
             // GroupBox_PS_W
@@ -114,6 +115,7 @@
             this.TextBox_PS_W.Name = "TextBox_PS_W";
             this.TextBox_PS_W.Size = new System.Drawing.Size(38, 22);
             this.TextBox_PS_W.TabIndex = 2;
+            this.TextBox_PS_W.Text = "0";
             this.TextBox_PS_W.WordWrap = false;
             // 
             // GroupBox_PS_Y
@@ -132,6 +134,7 @@
             this.TextBox_PS_Y.Name = "TextBox_PS_Y";
             this.TextBox_PS_Y.Size = new System.Drawing.Size(38, 22);
             this.TextBox_PS_Y.TabIndex = 1;
+            this.TextBox_PS_Y.Text = "0";
             this.TextBox_PS_Y.WordWrap = false;
             // 
             // GroupBox_PS_X
@@ -150,6 +153,7 @@
             this.TextBox_PS_X.Name = "TextBox_PS_X";
             this.TextBox_PS_X.Size = new System.Drawing.Size(38, 22);
             this.TextBox_PS_X.TabIndex = 0;
+            this.TextBox_PS_X.Text = "0";
             this.TextBox_PS_X.WordWrap = false;
             // 
             // groupBox1
@@ -179,6 +183,7 @@
             this.TextBox_Picture_H.Name = "TextBox_Picture_H";
             this.TextBox_Picture_H.Size = new System.Drawing.Size(38, 22);
             this.TextBox_Picture_H.TabIndex = 5;
+            this.TextBox_Picture_H.Text = "2048";
             this.TextBox_Picture_H.WordWrap = false;
             // 
             // groupBox3
@@ -197,6 +202,7 @@
             this.TextBox_Picture_W.Name = "TextBox_Picture_W";
             this.TextBox_Picture_W.Size = new System.Drawing.Size(38, 22);
             this.TextBox_Picture_W.TabIndex = 4;
+            this.TextBox_Picture_W.Text = "2048";
             this.TextBox_Picture_W.WordWrap = false;
             // 
             // groupBox6
